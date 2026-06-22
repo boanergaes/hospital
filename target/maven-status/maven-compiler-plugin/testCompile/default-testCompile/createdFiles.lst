@@ -1,0 +1,3 @@
+com\medscheduler\PatientTest.class
+com\medscheduler\AppointmentEngineTest.class
+com\medscheduler\ConflictDetectorTest.class
